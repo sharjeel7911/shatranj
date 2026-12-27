@@ -1,6 +1,6 @@
 <div align="center">
 
-# ♟️ Chess
+# ♟️ shatranj
 
 A fully functional console-based Chess game built in **C++** using **Object-Oriented Programming** — Semester 03 OOP Final Project.
 
