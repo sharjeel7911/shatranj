@@ -1,6 +1,6 @@
 <div align="center">
 
-# ♟️ shatranj
+# شطرنج`
 
 A fully functional console-based Chess game built in **C++** using **Object-Oriented Programming** — Semester 03 OOP Final Project.
 
@@ -23,26 +23,28 @@ A complete two-player chess game running in the terminal. Built from scratch usi
 
 ## ♟️ Pieces Implemented
 
-| Piece | Symbol | Movement |
-|-------|--------|----------|
-| King | `wK` / `bK` | One square any direction |
-| Queen | `wQ` / `bQ` | Any direction, unlimited range |
-| Rook | `wR` / `bR` | Horizontal & vertical, unlimited range |
-| Bishop | `wB` / `bB` | Diagonal, unlimited range |
-| Knight | `wN` / `bN` | L-shaped jumps |
-| Pawn | `wP` / `bP` | Forward move, diagonal capture |
+| Piece  | Symbol      | Movement                               |
+| ------ | ----------- | -------------------------------------- |
+| King   | `wK` / `bK` | One square any direction               |
+| Queen  | `wQ` / `bQ` | Any direction, unlimited range         |
+| Rook   | `wR` / `bR` | Horizontal & vertical, unlimited range |
+| Bishop | `wB` / `bB` | Diagonal, unlimited range              |
+| Knight | `wN` / `bN` | L-shaped jumps                         |
+| Pawn   | `wP` / `bP` | Forward move, diagonal capture         |
 
 ---
 
 ## ⚙️ Features
 
 **🎮 Gameplay**
+
 - Full two-player turn-based chess in the console
 - Coordinate-based input (e.g., `e2` → `e4`)
 - Move cancellation with `cancel` command
 - Resign anytime with `quit`
 
 **♟️ Chess Rules Fully Implemented**
+
 - Legal move validation for all 6 piece types
 - Check & Checkmate detection
 - Stalemate detection
@@ -55,6 +57,7 @@ A complete two-player chess game running in the terminal. Built from scratch usi
 - Draw by Agreement (offer & accept)
 
 **↩️ Undo System**
+
 - Undo the last move after every turn
 - Powered by a custom-built `MyStack<T>` template class
 
@@ -63,6 +66,7 @@ A complete two-player chess game running in the terminal. Built from scratch usi
 ## 🏗️ Architecture
 
 The project is built across **13 classes** following clean OOP design:
+
 ```
 Piece (abstract base)
 ├── Pawn
@@ -82,6 +86,7 @@ GameFlow       — handles the game loop and user input
 ---
 
 ## 🕹️ How to Play
+
 ```
 e2          → select the piece at e2
 e4          → move it to e4
@@ -97,6 +102,7 @@ After each move you'll be asked if you want to undo it. Enter `y` to undo or `n`
 ## 🚀 How to Run
 
 ### Option 1 — Any C++ Compiler
+
 ```bash
 g++ *.cpp -o chess && ./chess
 
@@ -114,6 +120,7 @@ g++ *.cpp -o chess && ./chess
 ---
 
 ## 🗂️ Project Structure
+
 ```
 
 chess/
