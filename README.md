@@ -1,6 +1,6 @@
 <div align="center">
 
-# شطرنج`
+# شطرنج
 
 A fully functional console-based Chess game built in **C++** using **Object-Oriented Programming** — Semester 03 OOP Final Project.
 
